@@ -1,0 +1,579 @@
+{
+  "Id": "E1007",
+  "Title": "C\u00E2u \u0111\u1ED1 m\u1EB9o Vi\u1EC7t Nam (Demo 30 c\u00E2u)",
+  "DurationSeconds": 30,
+  "IsOpen": false,
+  "OpenedAtUtc": null,
+  "Questions": [
+    {
+      "Id": "Q1",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng r\u1EEDa c\u00E0ng b\u1EA9n?",
+      "Options": [
+        {
+          "Text": "N\u01B0\u1EDBc"
+        },
+        {
+          "Text": "X\u00E0 ph\u00F2ng"
+        },
+        {
+          "Text": "Kh\u0103n lau"
+        },
+        {
+          "Text": "\u00C1o qu\u1EA7n"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q2",
+      "Content": "C\u00E1i g\u00EC c\u00F3 c\u1ED5 nh\u01B0ng kh\u00F4ng c\u00F3 \u0111\u1EA7u?",
+      "Options": [
+        {
+          "Text": "C\u00E1i chai"
+        },
+        {
+          "Text": "C\u00E1i \u00E1o"
+        },
+        {
+          "Text": "C\u00E1i b\u00E0n"
+        },
+        {
+          "Text": "C\u00E1i gh\u1EBF"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q3",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng n\u00F3i c\u00E0ng \u01B0\u1EDBt?",
+      "Options": [
+        {
+          "Text": "C\u00E1i mi\u1EC7ng"
+        },
+        {
+          "Text": "C\u00E1i m\u01B0a"
+        },
+        {
+          "Text": "C\u00E1i l\u01B0\u1EE1i"
+        },
+        {
+          "Text": "C\u00E1i n\u01B0\u1EDBc"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q4",
+      "Content": "C\u00E1i g\u00EC lu\u00F4n \u0111i nh\u01B0ng kh\u00F4ng bao gi\u1EDD \u0111\u1EBFn?",
+      "Options": [
+        {
+          "Text": "Th\u1EDDi gian"
+        },
+        {
+          "Text": "Con \u0111\u01B0\u1EDDng"
+        },
+        {
+          "Text": "D\u00F2ng s\u00F4ng"
+        },
+        {
+          "Text": "Kim \u0111\u1ED3ng h\u1ED3"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q5",
+      "Content": "C\u00E1i g\u00EC c\u00F3 m\u1EB7t v\u00E0 c\u00F3 tay nh\u01B0ng kh\u00F4ng c\u00F3 ch\u00E2n?",
+      "Options": [
+        {
+          "Text": "\u0110\u1ED3ng h\u1ED3"
+        },
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        },
+        {
+          "Text": "C\u00E1i b\u00E0n"
+        },
+        {
+          "Text": "C\u00E1i qu\u1EA1t"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q6",
+      "Content": "Con g\u00EC \u0111\u1EADp th\u00EC s\u1ED1ng, kh\u00F4ng \u0111\u1EADp th\u00EC ch\u1EBFt?",
+      "Options": [
+        {
+          "Text": "Con c\u00E1"
+        },
+        {
+          "Text": "Con mu\u1ED7i"
+        },
+        {
+          "Text": "Con tim"
+        },
+        {
+          "Text": "Con tr\u1ED1ng"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q7",
+      "Content": "C\u00E1i g\u00EC mua \u0111\u1EC3 \u0103n nh\u01B0ng kh\u00F4ng \u0103n \u0111\u01B0\u1EE3c?",
+      "Options": [
+        {
+          "Text": "B\u00E1t"
+        },
+        {
+          "Text": "\u0110\u0169a"
+        },
+        {
+          "Text": "Gia v\u1ECB"
+        },
+        {
+          "Text": "Th\u1EE9c \u0103n"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q8",
+      "Content": "C\u00E1i g\u00EC c\u00F3 r\u0103ng m\u00E0 kh\u00F4ng c\u00F3 mi\u1EC7ng?",
+      "Options": [
+        {
+          "Text": "C\u00E1i l\u01B0\u1EE3c"
+        },
+        {
+          "Text": "Con c\u00E1"
+        },
+        {
+          "Text": "C\u00E1i c\u01B0a"
+        },
+        {
+          "Text": "C\u1EA3 A v\u00E0 C"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q9",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng cao c\u00E0ng th\u1EA5p?",
+      "Options": [
+        {
+          "Text": "N\u00FAi"
+        },
+        {
+          "Text": "Gi\u00E1 c\u1EA3"
+        },
+        {
+          "Text": "Tu\u1ED5i t\u00E1c"
+        },
+        {
+          "Text": "\u00C1p su\u1EA5t"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q10",
+      "Content": "C\u00E1i g\u00EC c\u00F3 m\u1EAFt m\u00E0 kh\u00F4ng th\u1EA5y \u0111\u01B0\u1EDDng?",
+      "Options": [
+        {
+          "Text": "C\u00E1i kim"
+        },
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        },
+        {
+          "Text": "C\u00E1i k\u00E9o"
+        },
+        {
+          "Text": "C\u00E1i b\u00E3o"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q11",
+      "Content": "C\u00E1i g\u00EC lu\u00F4n ch\u1EA1y nh\u01B0ng kh\u00F4ng bao gi\u1EDD m\u1EC7t?",
+      "Options": [
+        {
+          "Text": "Con ch\u00F3"
+        },
+        {
+          "Text": "C\u00E1i \u0111\u1ED3ng h\u1ED3"
+        },
+        {
+          "Text": "D\u00F2ng s\u00F4ng"
+        },
+        {
+          "Text": "C\u1EA3 B v\u00E0 C"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q12",
+      "Content": "C\u00E1i g\u00EC c\u00F3 ch\u00ECa m\u00E0 kh\u00F4ng m\u1EDF \u0111\u01B0\u1EE3c c\u1EEDa?",
+      "Options": [
+        {
+          "Text": "C\u00E1i \u0111\u00E0n"
+        },
+        {
+          "Text": "C\u00E1i kh\u00F3a"
+        },
+        {
+          "Text": "C\u00E1i h\u00F2m"
+        },
+        {
+          "Text": "C\u00E1i r\u01B0\u01A1ng"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q13",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng d\u00E0i c\u00E0ng ng\u1EAFn?",
+      "Options": [
+        {
+          "Text": "Con \u0111\u01B0\u1EDDng"
+        },
+        {
+          "Text": "Th\u1EDDi gian"
+        },
+        {
+          "Text": "C\u00E1i b\u00F3ng"
+        },
+        {
+          "Text": "S\u1EE3i d\u00E2y"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q14",
+      "Content": "C\u00E1i g\u00EC b\u1EA1n gi\u1EEF l\u1EA1i nh\u01B0ng ng\u01B0\u1EDDi kh\u00E1c d\u00F9ng?",
+      "Options": [
+        {
+          "Text": "Ti\u1EC1n"
+        },
+        {
+          "Text": "L\u1EDDi h\u1EE9a"
+        },
+        {
+          "Text": "H\u01A1i th\u1EDF"
+        },
+        {
+          "Text": "C\u00E1i t\u00EAn"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q15",
+      "Content": "Con g\u00EC mang \u0111\u01B0\u1EE3c c\u1EA3 ng\u00F4i nh\u00E0 m\u00E0 kh\u00F4ng m\u1EC7t?",
+      "Options": [
+        {
+          "Text": "Con r\u00F9a"
+        },
+        {
+          "Text": "Con \u1ED1c"
+        },
+        {
+          "Text": "Con ki\u1EBFn"
+        },
+        {
+          "Text": "Con cua"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q16",
+      "Content": "C\u00E1i g\u00EC kh\u00F4ng c\u00F3 ch\u00E2n m\u00E0 v\u1EABn \u0111i?",
+      "Options": [
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        },
+        {
+          "Text": "C\u00E1i b\u00F3ng"
+        },
+        {
+          "Text": "\u0110\u00E1m m\u00E2y"
+        },
+        {
+          "Text": "Th\u1EDDi gian"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q17",
+      "Content": "C\u00E1i g\u00EC ban ng\u00E0y c\u00F3 4 ch\u00E2n, tr\u01B0a c\u00F3 2 ch\u00E2n, t\u1ED1i c\u00F3 3 ch\u00E2n?",
+      "Options": [
+        {
+          "Text": "Con m\u00E8o"
+        },
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        },
+        {
+          "Text": "Con ch\u00F3"
+        },
+        {
+          "Text": "Con kh\u1EC9"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q18",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng cho c\u00E0ng c\u00F2n nhi\u1EC1u?",
+      "Options": [
+        {
+          "Text": "Ti\u1EC1n"
+        },
+        {
+          "Text": "T\u00ECnh y\u00EAu"
+        },
+        {
+          "Text": "Ki\u1EBFn th\u1EE9c"
+        },
+        {
+          "Text": "C\u1EA3 B v\u00E0 C"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q19",
+      "Content": "C\u00E1i g\u00EC kh\u00F4ng \u0103n m\u00E0 v\u1EABn l\u1EDBn?",
+      "Options": [
+        {
+          "Text": "C\u00E1i b\u00F3ng"
+        },
+        {
+          "Text": "Ng\u1ECDn l\u1EEDa"
+        },
+        {
+          "Text": "C\u00E1i c\u00E2y"
+        },
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q20",
+      "Content": "C\u00E1i g\u00EC \u0111en khi mua, \u0111\u1ECF khi d\u00F9ng, x\u00E1m khi b\u1ECF?",
+      "Options": [
+        {
+          "Text": "Than"
+        },
+        {
+          "Text": "S\u1EAFt"
+        },
+        {
+          "Text": "C\u1EE7i"
+        },
+        {
+          "Text": "\u0110\u00E1"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q21",
+      "Content": "C\u00E1i g\u00EC c\u00F3 l\u01B0\u1EE1i m\u00E0 kh\u00F4ng n\u00F3i?",
+      "Options": [
+        {
+          "Text": "C\u00E1i gi\u00E0y"
+        },
+        {
+          "Text": "C\u00E1i k\u00E9o"
+        },
+        {
+          "Text": "C\u00E1i dao"
+        },
+        {
+          "Text": "C\u1EA3 A v\u00E0 C"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q22",
+      "Content": "C\u00E1i g\u00EC c\u00F3 \u0111\u1EA7u voi, \u0111u\u00F4i chu\u1ED9t?",
+      "Options": [
+        {
+          "Text": "Con v\u1EADt"
+        },
+        {
+          "Text": "Ch\u1EEF \u201Cvoi\u201D"
+        },
+        {
+          "Text": "Con tr\u00E2u"
+        },
+        {
+          "Text": "Con m\u00E8o"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q23",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng ch\u1EA1y c\u00E0ng ch\u1EADm?",
+      "Options": [
+        {
+          "Text": "Xe c\u1ED9"
+        },
+        {
+          "Text": "Pin \u0111i\u1EC7n tho\u1EA1i"
+        },
+        {
+          "Text": "Th\u1EDDi gian"
+        },
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q24",
+      "Content": "C\u00E1i g\u00EC c\u00F3 th\u1EC3 \u0111\u1EA7y nh\u01B0ng kh\u00F4ng bao gi\u1EDD tr\u00E0n?",
+      "Options": [
+        {
+          "Text": "Ly n\u01B0\u1EDBc"
+        },
+        {
+          "Text": "C\u00E1i t\u00FAi"
+        },
+        {
+          "Text": "L\u1ECBch"
+        },
+        {
+          "Text": "B\u1ED9 nh\u1EDB"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q25",
+      "Content": "C\u00E1i g\u00EC b\u1EA1n c\u00E0ng l\u1EA5y th\u00EC c\u00E0ng to?",
+      "Options": [
+        {
+          "Text": "C\u00E1i h\u1ED1"
+        },
+        {
+          "Text": "C\u00E1i t\u00FAi"
+        },
+        {
+          "Text": "C\u00E1i th\u00F9ng"
+        },
+        {
+          "Text": "C\u00E1i h\u1ED9p"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q26",
+      "Content": "C\u00E1i g\u00EC n\u00F3i \u0111\u01B0\u1EE3c m\u1ECDi th\u1EE9 nh\u01B0ng kh\u00F4ng c\u00F3 mi\u1EC7ng?",
+      "Options": [
+        {
+          "Text": "S\u00E1ch"
+        },
+        {
+          "Text": "Tivi"
+        },
+        {
+          "Text": "Radio"
+        },
+        {
+          "Text": "C\u1EA3 A, B, C"
+        }
+      ],
+      "CorrectIndex": 3
+    },
+    {
+      "Id": "Q27",
+      "Content": "C\u00E1i g\u00EC c\u00F3 tim nh\u01B0ng kh\u00F4ng c\u00F3 m\u00E1u?",
+      "Options": [
+        {
+          "Text": "Con ng\u01B0\u1EDDi"
+        },
+        {
+          "Text": "C\u00E1i c\u00E2y"
+        },
+        {
+          "Text": "C\u00E1i b\u1EAFp c\u1EA3i"
+        },
+        {
+          "Text": "Con v\u1EADt"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q28",
+      "Content": "C\u00E1i g\u00EC b\u1EA1n c\u00F3 th\u1EC3 b\u1EAFt nh\u01B0ng kh\u00F4ng th\u1EC3 n\u00E9m?",
+      "Options": [
+        {
+          "Text": "Con c\u00E1"
+        },
+        {
+          "Text": "C\u00E1i b\u00F3ng"
+        },
+        {
+          "Text": "C\u1EA3m l\u1EA1nh"
+        },
+        {
+          "Text": "Con m\u00E8o"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q29",
+      "Content": "C\u00E1i g\u00EC c\u00E0ng n\u00F3ng c\u00E0ng l\u1EA1nh?",
+      "Options": [
+        {
+          "Text": "Th\u1EDDi ti\u1EBFt"
+        },
+        {
+          "Text": "\u0110i\u1EC1u h\u00F2a"
+        },
+        {
+          "Text": "T\u1EE7 l\u1EA1nh"
+        },
+        {
+          "Text": "C\u00E1i b\u00F3ng"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q30",
+      "Content": "C\u00E1i g\u00EC lu\u00F4n \u1EDF ph\u00EDa tr\u01B0\u1EDBc b\u1EA1n nh\u01B0ng b\u1EA1n kh\u00F4ng bao gi\u1EDD th\u1EA5y \u0111\u01B0\u1EE3c?",
+      "Options": [
+        {
+          "Text": "G\u01B0\u01A1ng"
+        },
+        {
+          "Text": "T\u01B0\u01A1ng lai"
+        },
+        {
+          "Text": "Con \u0111\u01B0\u1EDDng"
+        },
+        {
+          "Text": "Th\u1EDDi gian"
+        }
+      ],
+      "CorrectIndex": 1
+    }
+  ]
+}

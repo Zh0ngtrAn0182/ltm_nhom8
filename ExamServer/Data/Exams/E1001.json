@@ -1,0 +1,29 @@
+﻿{
+  "Id": "E1001",
+  "Title": "Lý thuyết C#",
+  "DurationSeconds": 600,
+  "Questions": [
+    {
+      "Id": "Q1",
+      "Content": "C# thuộc nền tảng nào?",
+      "CorrectIndex": 0,
+      "Options": [
+        { "Text": ".NET" },
+        { "Text": "JVM" },
+        { "Text": "NodeJS" },
+        { "Text": "PHP Core" }
+      ]
+    },
+    {
+      "Id": "Q2",
+      "Content": "Kiểu dữ liệu nào là số nguyên trong C#?",
+      "CorrectIndex": 1,
+      "Options": [
+        { "Text": "string" },
+        { "Text": "int" },
+        { "Text": "bool" },
+        { "Text": "DateTime" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "Id": "E1002",
+  "Title": "L\u00FD thuy\u1EBFt C# c\u01A1 b\u1EA3n",
+  "DurationSeconds": 600,
+  "IsOpen": true,
+  "OpenedAtUtc": "2026-01-07T14:30:55.5368224Z",
+  "Questions": [
+    {
+      "Id": "Q1",
+      "Content": "C# thu\u1ED9c n\u1EC1n t\u1EA3ng n\u00E0o?",
+      "Options": [
+        {
+          "Text": ".NET"
+        },
+        {
+          "Text": "JVM"
+        },
+        {
+          "Text": "NodeJS"
+        },
+        {
+          "Text": "PHP Core"
+        },
+        {
+          "Text": ". Ki\u1EC3u d\u1EEF li\u1EC7u n\u00E0o d\u00F9ng \u0111\u1EC3 l\u01B0u s\u1ED1 nguy\u00EAn?"
+        },
+        {
+          "Text": "string"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": "int"
+        },
+        {
+          "Text": "char"
+        },
+        {
+          "Text": ". T\u1EEB kh\u00F3a n\u00E0o d\u00F9ng \u0111\u1EC3 khai b\u00E1o l\u1EDBp trong C#?"
+        },
+        {
+          "Text": "function"
+        },
+        {
+          "Text": "class"
+        },
+        {
+          "Text": "struct"
+        },
+        {
+          "Text": "define"
+        },
+        {
+          "Text": ". Ki\u1EC3u d\u1EEF li\u1EC7u n\u00E0o ch\u1EC9 nh\u1EADn true/false?"
+        },
+        {
+          "Text": "int"
+        },
+        {
+          "Text": "string"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": "double"
+        },
+        {
+          "Text": ". H\u00E0m n\u00E0o l\u00E0 \u0111i\u1EC3m b\u1EAFt \u0111\u1EA7u ch\u01B0\u01A1ng tr\u00ECnh?"
+        },
+        {
+          "Text": "Start()"
+        },
+        {
+          "Text": "Run()"
+        },
+        {
+          "Text": "Main()"
+        },
+        {
+          "Text": "Init()"
+        },
+        {
+          "Text": ". To\u00E1n t\u1EED so s\u00E1nh b\u1EB1ng?"
+        },
+        {
+          "Text": "="
+        },
+        {
+          "Text": "=="
+        },
+        {
+          "Text": "!="
+        },
+        {
+          "Text": "\u003C="
+        },
+        {
+          "Text": ". Ki\u1EC3u n\u00E0o l\u01B0u chu\u1ED7i?"
+        },
+        {
+          "Text": "char"
+        },
+        {
+          "Text": "int"
+        },
+        {
+          "Text": "string"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": ". C\u00E2u l\u1EC7nh r\u1EBD nh\u00E1nh?"
+        },
+        {
+          "Text": "for"
+        },
+        {
+          "Text": "while"
+        },
+        {
+          "Text": "if"
+        },
+        {
+          "Text": "foreach"
+        },
+        {
+          "Text": ". V\u00F2ng l\u1EB7p ch\u1EA1y \u00EDt nh\u1EA5t 1 l\u1EA7n?"
+        },
+        {
+          "Text": "for"
+        },
+        {
+          "Text": "while"
+        },
+        {
+          "Text": "do-while"
+        },
+        {
+          "Text": "foreach"
+        },
+        {
+          "Text": "0. T\u1EEB kh\u00F3a k\u1EBF th\u1EEBa l\u1EDBp?"
+        },
+        {
+          "Text": "inherit"
+        },
+        {
+          "Text": "extends"
+        },
+        {
+          "Text": "base"
+        },
+        {
+          "Text": ":"
+        }
+      ],
+      "CorrectIndex": 48
+    }
+  ]
+}

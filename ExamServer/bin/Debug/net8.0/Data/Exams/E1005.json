@@ -1,0 +1,199 @@
+{
+  "Id": "E1005",
+  "Title": "L\u00FD thuy\u1EBFt C# c\u01A1 b\u1EA3n (Demo 10 c\u00E2u)",
+  "DurationSeconds": 10,
+  "IsOpen": true,
+  "OpenedAtUtc": "2026-01-06T10:14:54.2899091Z",
+  "Questions": [
+    {
+      "Id": "Q1",
+      "Content": "C# thu\u1ED9c n\u1EC1n t\u1EA3ng n\u00E0o?",
+      "Options": [
+        {
+          "Text": ".NET"
+        },
+        {
+          "Text": "JVM"
+        },
+        {
+          "Text": "NodeJS"
+        },
+        {
+          "Text": "PHP Core"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q2",
+      "Content": "Ki\u1EC3u d\u1EEF li\u1EC7u n\u00E0o l\u00E0 s\u1ED1 nguy\u00EAn trong C#?",
+      "Options": [
+        {
+          "Text": "string"
+        },
+        {
+          "Text": "int"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": "DateTime"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q3",
+      "Content": "T\u1EEB kh\u00F3a n\u00E0o d\u00F9ng \u0111\u1EC3 khai b\u00E1o h\u1EB1ng s\u1ED1 trong C#?",
+      "Options": [
+        {
+          "Text": "readonly"
+        },
+        {
+          "Text": "const"
+        },
+        {
+          "Text": "static"
+        },
+        {
+          "Text": "fixed"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q4",
+      "Content": "To\u00E1n t\u1EED n\u00E0o d\u00F9ng \u0111\u1EC3 so s\u00E1nh b\u1EB1ng trong C#?",
+      "Options": [
+        {
+          "Text": "="
+        },
+        {
+          "Text": "=="
+        },
+        {
+          "Text": "==="
+        },
+        {
+          "Text": "!="
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q5",
+      "Content": "C\u00E2u l\u1EC7nh n\u00E0o d\u00F9ng \u0111\u1EC3 r\u1EBD nh\u00E1nh trong C#?",
+      "Options": [
+        {
+          "Text": "if"
+        },
+        {
+          "Text": "for"
+        },
+        {
+          "Text": "while"
+        },
+        {
+          "Text": "switch"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q6",
+      "Content": "V\u00F2ng l\u1EB7p n\u00E0o lu\u00F4n ch\u1EA1y \u00EDt nh\u1EA5t 1 l\u1EA7n?",
+      "Options": [
+        {
+          "Text": "for"
+        },
+        {
+          "Text": "while"
+        },
+        {
+          "Text": "do...while"
+        },
+        {
+          "Text": "foreach"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q7",
+      "Content": "Ki\u1EC3u d\u1EEF li\u1EC7u n\u00E0o ch\u1EE9a gi\u00E1 tr\u1ECB \u0111\u00FAng/sai?",
+      "Options": [
+        {
+          "Text": "char"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": "byte"
+        },
+        {
+          "Text": "double"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q8",
+      "Content": "Ph\u01B0\u01A1ng th\u1EE9c n\u00E0o in ra m\u00E0n h\u00ECnh console?",
+      "Options": [
+        {
+          "Text": "Console.ReadLine()"
+        },
+        {
+          "Text": "Console.WriteLine()"
+        },
+        {
+          "Text": "Console.Open()"
+        },
+        {
+          "Text": "Console.Input()"
+        }
+      ],
+      "CorrectIndex": 1
+    },
+    {
+      "Id": "Q9",
+      "Content": "Trong C#, List\u003CT\u003E n\u1EB1m trong namespace n\u00E0o?",
+      "Options": [
+        {
+          "Text": "System.IO"
+        },
+        {
+          "Text": "System.Linq"
+        },
+        {
+          "Text": "System.Collections.Generic"
+        },
+        {
+          "Text": "System.Threading"
+        }
+      ],
+      "CorrectIndex": 2
+    },
+    {
+      "Id": "Q10",
+      "Content": "T\u1EEB kh\u00F3a n\u00E0o d\u00F9ng \u0111\u1EC3 t\u1EA1o \u0111\u1ED1i t\u01B0\u1EE3ng m\u1EDBi?",
+      "Options": [
+        {
+          "Text": "this"
+        },
+        {
+          "Text": "new"
+        },
+        {
+          "Text": "var"
+        },
+        {
+          "Text": "void"
+        }
+      ],
+      "CorrectIndex": 1
+    }
+  ]
+}

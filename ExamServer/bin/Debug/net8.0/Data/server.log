@@ -1,0 +1,142 @@
+﻿[2026-01-06 18:10:30] SERVER START
+[2026-01-06 18:10:44] LOGIN_OK user=hs01 role=student
+[2026-01-06 18:11:19] LOGIN_FAIL user=admin
+[2026-01-06 18:11:23] LOGIN_OK user=admin role=admin
+[2026-01-06 18:11:23] DISCONNECT user=admin
+[2026-01-06 18:11:36] LOGIN_OK user=admin role=admin
+[2026-01-06 18:11:39] EXAM_OPEN by=admin exam=E1003
+[2026-01-06 18:12:05] START_EXAM user=hs01 exam=E1003
+[2026-01-06 18:12:12] SUBMIT user=hs01 exam=E1003 score=0/10 inTime=True
+[2026-01-06 18:12:12] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-06 18:12:12] DISCONNECT user=hs01
+[2026-01-06 18:12:19] CLIENT_ERR user=admin msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-06 18:12:19] DISCONNECT user=admin
+[2026-01-06 21:25:17] SERVER START
+[2026-01-06 21:25:31] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:27:31] SERVER START
+[2026-01-07 21:27:49] LOGIN_FAIL user=hs01
+[2026-01-07 21:27:54] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:27:54] DISCONNECT user=hs01
+[2026-01-07 21:28:00] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:28:39] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:28:39] DISCONNECT user=hs01
+[2026-01-07 21:29:01] LOGIN_FAIL user=hs01
+[2026-01-07 21:29:11] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:30:08] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:30:08] DISCONNECT user=hs01
+[2026-01-07 21:30:18] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:30:42] LOGIN_OK user=admin role=admin
+[2026-01-07 21:30:50] EXAM_CLOSE by=admin exam=E1004
+[2026-01-07 21:30:55] EXAM_OPEN by=admin exam=E1002
+[2026-01-07 21:31:42] SUBMIT user=hs01 exam=E1002 score=0/1 inTime=True
+[2026-01-07 21:31:42] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:31:42] DISCONNECT user=hs01
+[2026-01-07 21:31:43] CLIENT_ERR user=admin msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:31:43] DISCONNECT user=admin
+[2026-01-07 21:32:47] SERVER START
+[2026-01-07 21:32:56] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:33:18] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:33:18] DISCONNECT user=hs01
+[2026-01-07 21:33:55] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:34:09] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:34:09] DISCONNECT user=hs01
+[2026-01-07 21:34:16] SERVER START
+[2026-01-07 21:34:28] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:35:23] LOGIN_OK user=admin role=admin
+[2026-01-07 21:35:29] EXAM_OPEN by=admin exam=E1006
+[2026-01-07 21:36:05] EXAM_CLOSE by=admin exam=E1006
+[2026-01-07 21:36:14] EXAM_OPEN by=admin exam=E1006
+[2026-01-07 21:38:32] SUBMIT user=hs01 exam=E1006 score=0/30 inTime=False
+[2026-01-07 21:38:32] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:38:32] DISCONNECT user=hs01
+[2026-01-07 21:38:45] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:39:34] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:39:34] DISCONNECT user=hs01
+[2026-01-07 21:39:44] LOGIN_OK user=hs01 role=student
+[2026-01-07 21:40:32] SUBMIT user=hs01 exam=E1006 score=2/30 inTime=True
+[2026-01-07 21:40:48] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 21:40:48] DISCONNECT user=hs01
+[2026-01-07 22:25:56] SERVER START
+[2026-01-07 22:26:12] LOGIN_OK user=hs01 role=student
+[2026-01-07 22:26:47] SUBMIT user=hs01 exam=E1001 score=2/2 inTime=True
+[2026-01-07 22:27:58] SUBMIT user=hs01 exam=E1006 score=3/30 inTime=True
+[2026-01-07 22:28:41] SUBMIT user=hs01 exam=E1005 score=4/10 inTime=True
+[2026-01-07 22:28:54] SERVER START
+[2026-01-07 22:31:21] SERVER START
+[2026-01-07 22:31:29] LOGIN_FAIL user=admin
+[2026-01-07 22:31:35] LOGIN_OK user=admin role=admin
+[2026-01-07 22:31:35] DISCONNECT user=admin
+[2026-01-07 22:31:41] LOGIN_OK user=admin role=admin
+[2026-01-07 22:32:01] CLIENT_ERR user=admin msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 22:32:01] DISCONNECT user=admin
+[2026-01-07 22:32:08] LOGIN_OK user=hs01 role=student
+[2026-01-07 22:32:17] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 22:32:17] DISCONNECT user=hs01
+[2026-01-07 22:33:06] LOGIN_FAIL user=
+[2026-01-07 22:33:19] LOGIN_OK user=hs01 role=student
+[2026-01-07 22:33:28] SUBMIT user=hs01 exam=E1003 score=0/10 inTime=True
+[2026-01-07 22:39:06] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-07 22:39:06] DISCONNECT user=hs01
+[2026-01-08 13:45:10] SERVER START
+[2026-01-08 13:45:26] LOGIN_OK user=hs01 role=student
+[2026-01-08 13:45:37] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 13:45:37] DISCONNECT user=hs01
+[2026-01-08 13:46:34] SERVER START
+[2026-01-08 13:46:39] LOGIN_OK user=hs01 role=student
+[2026-01-08 13:47:59] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 13:47:59] DISCONNECT user=hs01
+[2026-01-08 13:48:29] LOGIN_OK user=hs01 role=student
+[2026-01-08 13:49:36] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 13:49:36] DISCONNECT user=hs01
+[2026-01-08 13:49:42] LOGIN_OK user=hs01 role=student
+[2026-01-08 13:50:28] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 13:50:28] DISCONNECT user=hs01
+[2026-01-08 13:59:38] SERVER START
+[2026-01-08 13:59:41] LOGIN_OK user=hs01 role=student
+[2026-01-08 13:59:52] SUBMIT user=hs01 exam=E1002 score=0/1 inTime=True
+[2026-01-08 14:00:03] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 14:00:03] DISCONNECT user=hs01
+[2026-01-08 14:04:53] SERVER START
+[2026-01-08 14:05:02] LOGIN_OK user=hs01 role=student
+[2026-01-08 14:06:01] SUBMIT user=hs01 exam=E1001 score=0/2 inTime=True
+[2026-01-08 14:06:01] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 14:06:01] DISCONNECT user=hs01
+[2026-01-08 18:54:08] SERVER START
+[2026-01-08 18:54:16] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:54:21] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:54:21] DISCONNECT user=hs01
+[2026-01-08 18:58:09] SERVER START
+[2026-01-08 18:58:15] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:58:36] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:58:36] DISCONNECT user=hs01
+[2026-01-08 18:58:42] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:58:59] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:58:59] DISCONNECT user=hs01
+[2026-01-08 18:59:05] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:59:11] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:59:11] DISCONNECT user=hs01
+[2026-01-08 18:59:17] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:59:24] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:59:24] DISCONNECT user=hs01
+[2026-01-08 18:59:30] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:59:36] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:59:36] DISCONNECT user=hs01
+[2026-01-08 18:59:42] LOGIN_OK user=hs01 role=student
+[2026-01-08 18:59:49] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 18:59:49] DISCONNECT user=hs01
+[2026-01-08 18:59:56] LOGIN_OK user=hs01 role=student
+[2026-01-08 19:00:04] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 19:00:04] DISCONNECT user=hs01
+[2026-01-08 19:00:10] LOGIN_OK user=hs01 role=student
+[2026-01-08 19:00:50] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 19:00:50] DISCONNECT user=hs01
+[2026-01-08 19:04:09] LOGIN_OK user=hs01 role=student
+[2026-01-08 19:09:19] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 19:09:19] DISCONNECT user=hs01
+[2026-01-08 19:09:45] LOGIN_OK user=hs01 role=student
+[2026-01-08 19:10:03] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 19:10:03] DISCONNECT user=hs01
+[2026-01-08 19:10:54] LOGIN_OK user=hs01 role=student
+[2026-01-08 19:11:06] SUBMIT user=hs01 exam=E1005 score=0/10 inTime=True
+[2026-01-08 19:11:06] CLIENT_ERR user=hs01 msg=Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-01-08 19:11:06] DISCONNECT user=hs01

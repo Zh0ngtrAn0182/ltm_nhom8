@@ -1,0 +1,51 @@
+﻿[
+  {
+    "Username": "admin",
+    "Password": "admin",
+    "FullName": "Quản trị",
+    "Role": "admin"
+  },
+  {
+    "Username": "teacher",
+    "Password": "123",
+    "FullName": "Giáo viên",
+    "Role": "teacher"
+  },
+  {
+    "Username": "hs01",
+    "Password": "123",
+    "FullName": "Học sinh 01",
+    "Role": "student"
+  },
+  {
+    "Username": "hs02",
+    "Password": "123",
+    "FullName": "Học sinh 02",
+    "Role": "student"
+  },
+  {
+    "Username": "hs03",
+    "Password": "123",
+    "FullName": "Học sinh 03",
+    "Role": "student"
+  },
+  {
+    "Username": "hs04",
+    "Password": "123",
+    "FullName": "Học sinh 04",
+    "Role": "student"
+  },
+ 
+  {
+    "Username": "hs05",
+    "Password": "123",
+    "FullName": "Học sinh 05",
+    "Role": "student"
+  },
+  {
+    "Username": "hs06",
+    "Password": "123",
+    "FullName": "Học sinh 06s",
+    "Role": "student"
+  }
+]

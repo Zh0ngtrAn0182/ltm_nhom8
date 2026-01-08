@@ -1,0 +1,47 @@
+{
+  "Id": "E1001",
+  "Title": "L\u00FD thuy\u1EBFt C#",
+  "DurationSeconds": 600,
+  "IsOpen": true,
+  "OpenedAtUtc": "2026-01-06T10:13:31.78027Z",
+  "Questions": [
+    {
+      "Id": "Q1",
+      "Content": "C# thu\u1ED9c n\u1EC1n t\u1EA3ng n\u00E0o?",
+      "Options": [
+        {
+          "Text": ".NET"
+        },
+        {
+          "Text": "JVM"
+        },
+        {
+          "Text": "NodeJS"
+        },
+        {
+          "Text": "PHP Core"
+        }
+      ],
+      "CorrectIndex": 0
+    },
+    {
+      "Id": "Q2",
+      "Content": "Ki\u1EC3u d\u1EEF li\u1EC7u n\u00E0o l\u00E0 s\u1ED1 nguy\u00EAn trong C#?",
+      "Options": [
+        {
+          "Text": "string"
+        },
+        {
+          "Text": "int"
+        },
+        {
+          "Text": "bool"
+        },
+        {
+          "Text": "DateTime"
+        }
+      ],
+      "CorrectIndex": 1
+    }
+  ]
+}
